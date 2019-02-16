@@ -1,3 +1,4 @@
+Commands that are not supported yet are marked with a *
 # Management
 ## Permissions
 |Command|Parameters|Required Permissions|Short Description|Details|
