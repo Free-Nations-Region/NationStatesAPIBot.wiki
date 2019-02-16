@@ -9,12 +9,15 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |3   	|ManagePermissions|
 |4   	|ManageRoles|
 |5   	|ManageRecruitment|
-# Management
+|6   	|SendTelegram|
+# Uncategorized
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---|---	|
 |/shutdown||0|Turns the bot off||
 |/sleep||0|Sets the bot in non-reactive mode||
 |/wakeup||0|Sets the bot in reactive mode again||
+|/sendTelegram*|telegramId, secretKey, recipients|6|Sends an non-recruitment telegram to list of recipients||
+# Management
 ## Permissions
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
@@ -26,5 +29,5 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
 |/refresh|all, rejected, new|5*|Refresh the nation database for the recruitment||
-|/startRecruitment*||5|Starts the recruitment process||
-|/stopRecruitment*||5|Stops the recruitment process||
+|/startRecruitment||5|Starts the recruitment process||
+|/stopRecruitment||5|Stops the recruitment process||
