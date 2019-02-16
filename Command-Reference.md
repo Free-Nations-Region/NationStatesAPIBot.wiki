@@ -27,4 +27,4 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |---	|---	|---	|---	|---	|
 |/refresh|all, rejected, new|5*|Refresh the nation database for the recruitment||
 |/startRecruitment*||5|Starts the recruitment process||
-|/stopsRecruitment*||5|Stops the recruitment process||
+|/stopRecruitment*||5|Stops the recruitment process||
