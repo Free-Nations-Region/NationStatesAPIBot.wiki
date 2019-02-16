@@ -39,7 +39,7 @@ _Permission_: Means a permission required for executing some command on the bot.
 * Showing the source of that permission
 ### /grantPermission
 **Status:** implemented  
-**Description:** Grants a specified permission explicitly to a user.
+**Description:** Grants a specified permission explicitly to a user.  
 **Parameters:** string discordUserId, int permissionId  
 **Acceptance:** in private channels only -> sending in public channels will cause the bot to delete the message and contact _**currentUser**_ via a private channel.  
 **Requirements:** _ManagePermissions_ permission  
