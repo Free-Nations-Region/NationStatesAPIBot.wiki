@@ -2,7 +2,7 @@
 
 # Who can execute commands?
 1. The as _**BotAdmin**_ defined user can perform any command even without any permission in the database
-2. Any User that have the permission _ExecuteCommands_. Every User added to Database gets assigned to the Role "Default-User" which contains the _ExecuteCommands_ permission per default.
+2. Any User that have the permission _ExecuteCommands_. Every User added to Database gets assigned to the Role "Default-User" by default, which contains the _ExecuteCommands_ permission per default.
 
 Any command requires at least the _ExecuteCommands_ permission. You can exclude any users, except BotAdmin, from executing commands by revoking their _ExecuteCommands_ permission.
 # Definitions
