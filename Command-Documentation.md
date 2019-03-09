@@ -24,7 +24,28 @@ _Permission_: Means a permission required for executing some command on the bot.
 **Description:** Returns an Embed with current status information
 **Parameters:** none
 **Acceptance:** in public and private channels  
-**Requirements:** _ExecuteCommands_ permission  
+**Requirements:** _ExecuteCommands_ permission
+
+### /sleep
+**Status:** supported since v2.1  
+**Description:** Sets the bot into unreactive mode, used for using production and development bot parallel
+**Parameters:** none
+**Acceptance:** in public and private channels  
+**Requirements:** _BotAdmin only_
+
+### /wakeup
+**Status:** supported since v2.1  
+**Description:** Sets the bot into reactive mode, used for using production and development bot parallel
+**Parameters:** none
+**Acceptance:** in public and private channels  
+**Requirements:** _BotAdmin only_
+
+### /shutdown
+**Status:** supported since v2.0  
+**Description:** Shuts the bot off, stops recruitment, logs it out of discord and exits the application
+**Parameters:** none
+**Acceptance:** in public and private channels  
+**Requirements:** _BotAdmin only_
 
 ## Permission Commands
 ### /checkUser  
