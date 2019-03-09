@@ -9,29 +9,30 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |3   	|ManagePermissions|
 |4   	|ManageRoles|
 |5   	|ManageRecruitment|
-|6   	|SendTelegram|
+
 # Uncategorized
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---|---	|
-|/shutdown||0|Turns the bot off||
-|/sleep||0|Sets the bot in non-reactive mode||
-|/wakeup||0|Sets the bot in reactive mode again||
-|/sendTelegram*|telegramId, secretKey, recipients|6|Sends an non-recruitment telegram to list of recipients||
+|/shutdown||0|Turns the bot off|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#shutdown)|
+|/sleep||0|Sets the bot in non-reactive mode|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#sleep)|
+|/wakeup||0|Sets the bot in reactive mode again|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#wakeup)|
+
 # Management
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
 |/status|-|1|Replies with an Embed with current status information|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#status)|
 |/ping|-|1|Replies with an 'Pong !'|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#ping)|
+
 ## Permissions
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
 |/checkUser|discordUserId|3*|Returns permissions of user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkuser)|
 |/checkPerm|permissionId|3*|Returns users who have a permission|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkperm)|
-|/grantPermission|discordUserId, permissionId|3*|Grants a permission to a user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#grantpermission)|
+|/grantPermission|discordUserId, permissionId|3|Grants a permission to a user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#grantpermission)|
 
 ## Recruitment
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
-|/refresh|all, rejected, new|5*|Refresh the nation database for the recruitment||
+|/refresh|all, rejected, new|2|Refresh the nation database for the recruitment||
 |/startRecruitment||5|Starts the recruitment process||
 |/stopRecruitment||5|Stops the recruitment process||
