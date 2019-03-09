@@ -85,4 +85,14 @@ _Permission_: Means a permission required for executing some command on the bot.
 **Status:** supported since v2.0  
 **Description:** Refresh the nation database for the recruitment. Replies with the result of the action.  
 **Parameters:** string type, can be 'all','rejected' or 'new' 
+**Requirements:** _AccessPending_ permission    
+
+### /startRecruitment
+**Status:** supported since v2.0  
+**Description:** Starts the recruitment process
+**Requirements:** _ManagePermissions_ permission    
+
+### /stopRecruitment
+**Status:** supported since v2.0  
+**Description:** Stops the recruitment process
 **Requirements:** _ManagePermissions_ permission    
