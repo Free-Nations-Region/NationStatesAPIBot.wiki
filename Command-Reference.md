@@ -13,9 +13,9 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 # Uncategorized
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---|---	|
-|/shutdown||0|Turns the bot off|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#shutdown)|
-|/sleep||0|Sets the bot in non-reactive mode|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#sleep)|
-|/wakeup||0|Sets the bot in reactive mode again|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#wakeup)|
+|/shutdown|-|0|Turns the bot off|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#shutdown)|
+|/sleep|-|0|Sets the bot in non-reactive mode|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#sleep)|
+|/wakeup|-|0|Sets the bot in reactive mode again|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#wakeup)|
 
 # Management
 |Command|Parameters|Permissions|Description|Details|
@@ -34,5 +34,5 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
 |/refresh|all, rejected, new|2|Refresh the nation database for the recruitment||
-|/startRecruitment||5|Starts the recruitment process||
-|/stopRecruitment||5|Stops the recruitment process||
+|/startRecruitment|-|5|Starts the recruitment process||
+|/stopRecruitment|-|5|Stops the recruitment process||
