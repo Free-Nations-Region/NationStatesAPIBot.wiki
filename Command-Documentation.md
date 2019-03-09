@@ -12,7 +12,6 @@ _**BotAdmin**_: The user who is defined to be the owner or administrator of the 
 _Role_: Means a role that was assigned to a user or a group user which gives them specific permissions on executing commands on the bot. **But this doesn't mean or is related to discord roles**.  
 _Permission_: Means a permission required for executing some command on the bot. **But this doesn't mean or is related to discord permissions**   
 # Management Commands
-## Implemented
 ### /status
 **Status:** supported since v2.2  
 **Description:** Returns an Embed with current status information
@@ -27,8 +26,7 @@ _Permission_: Means a permission required for executing some command on the bot.
 **Acceptance:** in public and private channels  
 **Requirements:** _ExecuteCommands_ permission  
 
-# Permission Commands
-## Implemented
+## Permission Commands
 ### /checkUser  
 **Status:** supported since v2.0  
 **Description:** Returns permissions of a specified User  
@@ -47,7 +45,6 @@ _Permission_: Means a permission required for executing some command on the bot.
 **Acceptance:** in public and private channels  
 **Requirements:** _ManagePermissions_ permission  
 **Remarks:** Response is only sent in private channel. If no private channel with _**currentUser**_ exists one will be created.
- 
 **Planned:**  
 * Support of permission names
 * Support of role permissions
@@ -63,33 +60,3 @@ _Permission_: Means a permission required for executing some command on the bot.
 * Support of mentions
 * Support of permission names
 * Grant of permissions to roles
-## Not yet implemented
-### /checkMe
-**Status:** Not yet implemented  
-**Description:** Returns the permissions of the _**current User**_  
-**Parameters:** None  
-**Acceptance:** in public and private channels  
-**Remarks:** Response is only sent in private channel. If no private channel with _**currentUser**_ exists one will be created.
-**Planned:**  
-* Returning roles currently assigned to the _**currentUser**_
-* Showing the source of that permission  
-### /checkRole
-**Status:** Not yet implemented  
-**Description:** Returns permissions of a specified Role  
-**Parameters:** int roleId  
-**Acceptance:** in public and private channels  
-**Remarks:** Response is only sent in private channel. If no private channel with _**currentUser**_ exists one will be created.  
-**Planned:**
-* Return users who are assigned to that role
-### /revokePermission
-**Status:** Not yet implemented  
-**Description:** Revokes a specified permission from a user.
-**Parameters:** string discordUserId, int permissionId  
-**Acceptance:** in private channels only -> sending in public channels will cause the bot to delete the message and contact _**currentUser**_ via a private channel.  
-**Requirements:** _ManagePermissions_ permission  
-**Remarks:** Response is only sent in private channel. If no private channel with _**currentUser**_ exists one will be created.  
-**Planned:**  
-* Support of mentions
-* Support of permission names
-* Revoke of permissions of roles
-  
