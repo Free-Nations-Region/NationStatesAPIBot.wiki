@@ -20,8 +20,8 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 # Management
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
-|/status|-|1|Replies with an Embed with current status information||
-|/ping|-|1|Replies with an 'Pong !'||
+|/status|-|1|Replies with an Embed with current status information|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#status)|
+|/ping|-|1|Replies with an 'Pong !'|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#ping)|
 ## Permissions
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
