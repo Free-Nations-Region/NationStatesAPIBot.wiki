@@ -18,13 +18,17 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |/wakeup||0|Sets the bot in reactive mode again||
 |/sendTelegram*|telegramId, secretKey, recipients|6|Sends an non-recruitment telegram to list of recipients||
 # Management
+|Command|Parameters|Permissions|Description|Details|
+|---	|---	|---	|---	|---	|
+|/status|-|1|Replies with an Embed with current status information||
+|/ping|-|1|Replies with an 'Pong !'||
 ## Permissions
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
 |/checkUser|discordUserId|3*|Returns permissions of user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkuser)|
 |/checkPerm|permissionId|3*|Returns users who have a permission|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkperm)|
-|/addUser|discordUserId|0|Adds a user to the database|to be removed|
 |/grantPermission|discordUserId, permissionId|3*|Grants a permission to a user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#grantpermission)|
+
 ## Recruitment
 |Command|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|
