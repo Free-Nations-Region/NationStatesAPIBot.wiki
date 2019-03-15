@@ -33,8 +33,8 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 ## Permissions
 |Command|Alias|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|---	|
-|/checkUser|-|discordUserId|3*|Returns permissions of user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkuser)|
-|/checkPerm|-|permissionId|3*|Returns users who have a permission|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkperm)|
+|/checkUser|-|discordUserId|3|Returns permissions of user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkuser)|
+|/checkPerm|-|permissionId|3|Returns users who have a permission|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkperm)|
 |/grantPermission|-|discordUserId, permissionId|3|Grants a permission to a user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#grantpermission)|
 
 ## Recruitment
