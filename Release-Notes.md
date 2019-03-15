@@ -3,4 +3,4 @@
 - Wrong decimal delimiter
 - Commands get triggered without the prefix
 ## Features
-- /region, /r - Command for basic stats about 
+- /region, /r - Command for basic stats about a region
