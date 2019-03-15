@@ -21,8 +21,8 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 
 |Command|Alias|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|---	|
-|/nation|/n|nationName|1|Replies with some basic stats about the specified nation||
-|/region|/r|regionName|1|Replies with some basic stats about the specified region||
+|/nation|/n|nationName|1|Replies with some basic stats about the specified nation|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#nation)|
+|/region|/r|regionName|1|Replies with some basic stats about the specified region|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#region)|
 
 # Management
 |Command|Alias|Parameters|Permissions|Description|Details|
