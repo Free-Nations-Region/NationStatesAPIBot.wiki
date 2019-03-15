@@ -4,6 +4,7 @@
 
 Any command requires at least the _ExecuteCommands_ permission. You can exclude any users, except BotAdmin, from executing commands by revoking their _ExecuteCommands_ permission.  
 
+If no _Alias_ is mentioned the command doesn't have any aliases.
 If no _Parameters_ is mentioned the command doesn't take any parameters.  
 If no _Acceptance_ is mentioned the command is accepted in both private and public channels.  
 If no _Requirements_ is mentioned the _ExecuteCommands_ permission is at least required to execute it.  
@@ -16,6 +17,17 @@ _**BotAdmin**_: The user who is defined to be the owner or administrator of the 
 # Distinction
 _Role_: Means a role that was assigned to a user or a group user which gives them specific permissions on executing commands on the bot. **But this doesn't mean or is related to discord roles**.  
 _Permission_: Means a permission required for executing some command on the bot. **But this doesn't mean or is related to discord permissions**   
+# Stats Commands
+### /nation
+**Status:** supported since v2.3  
+**Description:** Returns an Embed with nation stats  
+**Data:** Category, Demonym2Plural, Flag, Fullname, Population, Region, Founded, LastActivity, Influence, WA-Status, Civil Rights, Economy, Political Freedom, EndorsementCount, Residency
+ 
+### /region
+**Status:** supported since v2.4  
+**Description:** Returns an Embed with region stats  
+**Data:** Name, NumNations, Delegate, DelegateInfluence, DelegateEndorsementCount, Founder, Founded, Flag, Power, Tags
+
 # Management Commands
 ### /status
 **Status:** supported since v2.2  
@@ -24,8 +36,6 @@ _Permission_: Means a permission required for executing some command on the bot.
 ### /ping
 **Status:** supported since v2.2  
 **Description:** Returns an Embed with current status information
-**Parameters:** none
-**Requirements:** _ExecuteCommands_ permission
 
 ### /sleep
 **Status:** supported since v2.1  
@@ -36,13 +46,11 @@ _Permission_: Means a permission required for executing some command on the bot.
 ### /wakeup
 **Status:** supported since v2.1  
 **Description:** Sets the bot into reactive mode, used for using production and development bot parallel
-**Parameters:** none
 **Requirements:** _BotAdmin only_
 
 ### /shutdown
 **Status:** supported since v2.0  
 **Description:** Shuts the bot off, stops recruitment, logs it out of discord and exits the application
-**Parameters:** none
 **Requirements:** _BotAdmin only_
 
 ## Permission Commands
