@@ -11,34 +11,35 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |5   	|ManageRecruitment|
 
 # Uncategorized
-|Command|Parameters|Permissions|Description|Details|
-|---	|---	|---	|---|---	|
-|/shutdown|-|0|Turns the bot off|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#shutdown)|
-|/sleep|-|0|Sets the bot in non-reactive mode|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#sleep)|
-|/wakeup|-|0|Sets the bot in reactive mode again|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#wakeup)|
+|Command|Alias|Parameters|Permissions|Description|Details|
+|---	|---	|---	|---	|---|---	|
+|/shutdown|-|-|0|Turns the bot off|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#shutdown)|
+|/sleep|-|-|0|Sets the bot in non-reactive mode|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#sleep)|
+|/wakeup|-|-|0|Sets the bot in reactive mode again|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#wakeup)|
 
 # Statistics
 
-|Command|Parameters|Permissions|Description|Details|
-|---	|---	|---	|---	|---	|
-|/nation|nationName|1|Replies with some basic stats about the specified nation||
+|Command|Alias|Parameters|Permissions|Description|Details|
+|---	|---	|---	|---	|---	|---	|
+|/nation|/n|nationName|1|Replies with some basic stats about the specified nation||
+|/region|/r|regionName|1|Replies with some basic stats about the specified region||
 
 # Management
-|Command|Parameters|Permissions|Description|Details|
-|---	|---	|---	|---	|---	|
-|/status|-|1|Replies with an Embed with current status information|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#status)|
-|/ping|-|1|Replies with an 'Pong !'|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#ping)|
+|Command|Alias|Parameters|Permissions|Description|Details|
+|---	|---	|---	|---	|---	|---	|
+|/status|-|-|1|Replies with an Embed with current status information|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#status)|
+|/ping|-|-|1|Replies with an 'Pong !'|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#ping)|
 
 ## Permissions
-|Command|Parameters|Permissions|Description|Details|
-|---	|---	|---	|---	|---	|
-|/checkUser|discordUserId|3*|Returns permissions of user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkuser)|
-|/checkPerm|permissionId|3*|Returns users who have a permission|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkperm)|
-|/grantPermission|discordUserId, permissionId|3|Grants a permission to a user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#grantpermission)|
+|Command|Alias|Parameters|Permissions|Description|Details|
+|---	|---	|---	|---	|---	|---	|
+|/checkUser|-|discordUserId|3*|Returns permissions of user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkuser)|
+|/checkPerm|-|permissionId|3*|Returns users who have a permission|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#checkperm)|
+|/grantPermission|-|discordUserId, permissionId|3|Grants a permission to a user|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#grantpermission)|
 
 ## Recruitment
-|Command|Parameters|Permissions|Description|Details|
-|---	|---	|---	|---	|---	|
-|/refresh|all, rejected, new|2|Refresh the nation database for the recruitment|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#refresh)|
-|/startRecruitment|-|5|Starts the recruitment process|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#startrecruitment)|
-|/stopRecruitment|-|5|Stops the recruitment process|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#startrecruitment)|
+|Command|Alias|Parameters|Permissions|Description|Details|
+|---	|---	|---	|---	|---	|---	|
+|/refresh|-|all, rejected, new|2|Refresh the nation database for the recruitment|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#refresh)|
+|/startRecruitment|-|-|5|Starts the recruitment process|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#startrecruitment)|
+|/stopRecruitment|-|-|5|Stops the recruitment process|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#startrecruitment)|
