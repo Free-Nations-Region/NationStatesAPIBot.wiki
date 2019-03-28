@@ -1,3 +1,8 @@
+# Version 2.5
+## Features
+- Current GA/SC Vote on NationStats
+- Removed rejected nations from pending
+- /nationsendorsed (/ne) command
 # Version 2.4
 ## Bugfixes
 - Wrong decimal delimiter
@@ -8,3 +13,7 @@
 # Version 2.3
 ## Features
 - /nation - Command for basic stats about a nation
+# Thank you for your support !
+- MyNation
+- WhiteBlueSilverWolf / Dierexa
+- SouthAsians
