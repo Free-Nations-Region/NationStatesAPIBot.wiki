@@ -23,6 +23,7 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |---	|---	|---	|---	|---	|---	|
 |/nation|/n|nationName|1|Replies with some basic stats about the specified nation|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#nation)|
 |/region|/r|regionName|1|Replies with some basic stats about the specified region|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#region)|
+|/nationsendorsed|/ne|nationName|1|Replies with all nation names which endorsed the specified nation ||
 
 # Management
 |Command|Alias|Parameters|Permissions|Description|Details|
@@ -40,6 +41,6 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 ## Recruitment
 |Command|Alias|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|---	|
-|/refresh|-|all, rejected, new|2|Refresh the nation database for the recruitment|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#refresh)|
+|/refresh|-|-|2|Refresh the nation database for the recruitment|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#refresh)|
 |/startRecruitment|-|-|5|Starts the recruitment process|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#startrecruitment)|
 |/stopRecruitment|-|-|5|Stops the recruitment process|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#startrecruitment)|
