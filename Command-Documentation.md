@@ -90,9 +90,9 @@ _Permission_: Means a permission required for executing some command on the bot.
 
 ## Recruitment Commands
 ### /refresh
-**Status:** supported since v2.0  
+**Status:** supported since v2.0 (changed in v2.5 to no paramters)  
 **Description:** Refresh the nation database for the recruitment. Replies with the result of the action.  
-**Parameters:** string type, can be 'all','rejected' or 'new' 
+**Parameters:** (no parameters since v2.5) string type, can be 'all','rejected' or 'new' 
 **Requirements:** _AccessPending_ permission    
 
 ### /startRecruitment
