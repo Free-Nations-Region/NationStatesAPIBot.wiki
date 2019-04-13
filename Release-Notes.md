@@ -1,5 +1,9 @@
 # Version 2.5
-## Features
+## Version 2.5.1
+### Features
+- Minor Improvements to BasicNationStats
+## Version 2.5.0
+### Features
 - Current GA/SC Vote on NationStats
 - Removed rejected nations from pending
 - /nationsendorsed (/ne) command
