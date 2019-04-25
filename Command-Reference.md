@@ -42,5 +42,6 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |Command|Alias|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---	|---	|
 |/refresh|-|-|2|Refresh the nation database for the recruitment|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#refresh)|
+|/rn|-|nation count|5|Returns the specified number of nations who would receive recruitment telegrams||
 |/startRecruitment|-|-|5|Starts the recruitment process|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#startrecruitment)|
 |/stopRecruitment|-|-|5|Stops the recruitment process|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#startrecruitment)|
