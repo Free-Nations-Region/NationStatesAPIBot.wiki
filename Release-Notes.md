@@ -18,6 +18,6 @@
 ## Features
 - /nation - Command for basic stats about a nation
 # Thank you for your support !
-- MyNation
-- WhiteBlueSilverWolf / Dierexa
 - SouthAsians
+- WhiteBlueSilverWolf / Dierexa
+- MyNation
