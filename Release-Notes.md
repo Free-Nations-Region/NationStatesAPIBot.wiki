@@ -1,5 +1,27 @@
+# Version 2.6
+## Version 2.6.3
+### Bugfixes
+- New users aren't added to the database
+## Version 2.6.2
+### Features
+- /rns command (recruitable nation status)
+## Version 2.6.1
+### Features
+- Maintenance notice
+### Bugfixes
+- Probably to long message causing bug with /rn command 
+- duplicate replies using /rn command
+- Check if recepient would receive telegram again 
+- Fix on blocking when a recipient wouldn't receive a telegram
+- Recruitment blocks its self because status get not be set correctly
+- Maintenance Notice Spam
+- No Commands get executed
+- No Maintenance notice for BotAdmin  
+## Version 2.6
+### Features
+- /rn (recruitable nations) command
 # Version 2.5
-## Version 2.5.1
+## Version 2.5.1 / Version 2.5.2
 ### Features
 - Minor Improvements to BasicNationStats
 ## Version 2.5.0
