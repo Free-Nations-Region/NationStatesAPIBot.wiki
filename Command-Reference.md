@@ -9,11 +9,12 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |3   	|ManagePermissions|
 |4   	|ManageRoles|
 |5   	|ManageRecruitment|
+|6   	|GenerateOVCCodes|
 
 # Uncategorized
 |Command|Alias|Parameters|Permissions|Description|Details|
 |---	|---	|---	|---	|---|---	|
-|/shutdown|-|-|0|Turns the bot off|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#shutdown)|
+|/shutdown|/stop|-|0|Turns the bot off|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#shutdown)|
 |/sleep|-|-|0|Sets the bot in non-reactive mode|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#sleep)|
 |/wakeup|-|-|0|Sets the bot in reactive mode again|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#wakeup)|
 
@@ -30,6 +31,7 @@ Permissions marked with * are currently not checked and only allowed to BotAdmin
 |---	|---	|---	|---	|---	|---	|
 |/status|-|-|1|Replies with an Embed with current status information|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#status)|
 |/ping|-|-|1|Replies with an 'Pong !'|[Link](https://github.com/drehtisch/NationStatesAPIBot/wiki/Command-Documentation#ping)|
+|/ovc|-|Some identifier|6|Replies via dm with an 15-character ownership verification code||
 
 ## Permissions
 |Command|Alias|Parameters|Permissions|Description|Details|
