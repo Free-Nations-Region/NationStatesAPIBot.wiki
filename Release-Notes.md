@@ -1,4 +1,21 @@
+# Version 3.1 (WIP)
+## Features
+- Add refounded nations to pending
+## Bugfixes
+- Prevent try to parse stream result of 404 request
+- Prevent wrong command triggering with SeperatorChar
+- Fix Criteria Check on Nations
+- Fix: Under certain conditions "DoesNationFitCriteria" can get into an endless loop.
+- Ensure no duplicates on /rn command
+# Version 3.0
+## Features
+- Huge Refactoring
+- Citizenship status removed
+- Criteria check on requesting recruitable nations
 # Version 2.6
+## Version 2.6.4
+### Features
+- Ownership Verification Codes
 ## Version 2.6.3
 ### Bugfixes
 - New users aren't added to the database
@@ -43,3 +60,4 @@
 - SouthAsians
 - WhiteBlueSilverWolf / Dierexa
 - MyNation
+- Krypton-Nova / Bion / David
