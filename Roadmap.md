@@ -12,19 +12,20 @@ All Points prefixed with Maybe are not known if they will be implemented with th
 - Implement Cache First Approach with help of dumps, etc. (done)
 - Add refounded nations to pending (done) 
 - Revoke Permission Command (done)
+- Generate a List of (EVC like OVC) amount: number of eligible voters (done)
 
-- Get all (in FNR) eligible to voters
-- Generate a List of (EVC like OVC) amount: number of eligible voters
-- Get Nations that were endorsed by a nation (endorsed) (on cache only) (and nne too)
-
-- Stats about success of manual and automatic recruitment -> - (send, skipped, failed, pending count) for total from dump and db  
-- Maybe (- Polls)
+- Get Nations that were endorsed by a nation (endorsed) (on cache only) (and nne too) (pending)
+- Stats about success of manual and automatic recruitment -> - (send, skipped, failed, pending count) for total from dump and db  (pending)
 
 ### Planned for Mid/Late August
 - Allow nations to have multiple status
 - Help Command
 - Polls  
-- Maybe (- CleanUp of nation pool on regular basis)  
+- Check if a nation is recruitable before adding to pending
+- Pick random recruitable nations if there are no more new nations to recruit
+- Add and Remove regions to recruit from.
+
+- Maybe (- CleanUp of nation table (remove failed and skipped) on regular basis)  
 - Maybe (- Introduce Basic RP Economy & Finance System)  
 
 ### Planned for Late September
