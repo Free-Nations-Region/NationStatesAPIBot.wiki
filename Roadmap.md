@@ -8,7 +8,7 @@ All Points prefixed with Maybe are not known if they will be implemented with th
 
 ---
 
-### Planned for July 15th
+### Planned for v3.1
 - Implement Cache First Approach with help of dumps, etc. (done)
 - Add refounded nations to pending (done) 
 - Revoke Permission Command (done)
@@ -17,7 +17,7 @@ All Points prefixed with Maybe are not known if they will be implemented with th
 - Get Nations that were endorsed by a nation (endorsed) (on cache only) (and nne too) (pending)
 - Stats about success of manual and automatic recruitment -> - (send, skipped, failed, pending count) for total from dump and db  (pending)
 
-### Planned for Mid/Late August
+### Planned for v3.2
 - Allow nations to have multiple status
 - Help Command
 - Polls  
@@ -28,7 +28,7 @@ All Points prefixed with Maybe are not known if they will be implemented with th
 - Maybe (- CleanUp of nation table (remove failed and skipped) on regular basis)  
 - Maybe (- Introduce Basic RP Economy & Finance System)  
 
-### Planned for Late September
+### Planned for v3.3
 - Introduce Basic RP Economy & Finance System
 - Activity Points for verified nations on NationStates activity and discord activity -> Extensive RP Economy Features
 - SpamDetect/Report to Moderators (for discord & RMB)
@@ -44,3 +44,4 @@ All Points prefixed with Maybe are not known if they will be implemented with th
 - RMB <-> Discord Bridge
 - Assign and Revoke Roles
 - Assign and Revoke Role permissions
+- Move to MongoDB for more flexibility on data storage
