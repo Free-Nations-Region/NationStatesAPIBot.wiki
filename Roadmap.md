@@ -7,15 +7,9 @@ Release times are **NOT** guaranteed and may change without notice.
 All Points prefixed with Maybe are not known if they will be implemented with that version yet.
 
 ---
-
-### Planned for v3.1
-- Implement Cache First Approach with help of dumps, etc. (done)
-- Add refounded nations to pending (done) 
-- Revoke Permission Command (done)
-- Generate a List of (EVC like OVC) amount: number of eligible voters (done)
-
-- Get Nations that were endorsed by a nation (endorsed) (on cache only) (and nne too) (pending)
-- Stats about success of manual and automatic recruitment -> - (send, skipped, failed, pending count) for total from dump and db  (pending)
+### Version 4.0
+It may happen that the bot gets a huge refactoring again to change the database from MySql to MongoDb.
+All Features for > 3.1 will then be moved to >4.0
 
 ### Planned for v3.2
 - Allow nations to have multiple status
