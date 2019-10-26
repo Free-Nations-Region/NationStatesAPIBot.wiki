@@ -1,4 +1,4 @@
-# Version 3.1 (WIP)
+# Version 3.1
 ## Features
 - Add refounded nations to pending
 ## Bugfixes
