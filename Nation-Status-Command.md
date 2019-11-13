@@ -1,5 +1,3 @@
-# Nation Status
-
 Assuming SeperatorChar is ``/``.
 
 ## Description
